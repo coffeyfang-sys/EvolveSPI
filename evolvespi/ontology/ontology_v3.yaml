@@ -1,0 +1,23 @@
+entity_types:
+  - id: person_object
+    description: People or interactive agents in the scene
+  - id: scene_type
+    description: Place or environment type
+  - id: action
+    description: Mechanism-level robot behavior phrase
+  - id: situational_cue
+    description: Visible social or affective cue; requires clue_subtype
+
+clue_subtypes:
+  - age
+  - expression
+  - gaze
+  - gesture
+  - mood
+
+rules:
+  - "Required: 1 scene_type + 1 person_object + at least 1 action"
+  - "Situational cues only if visible; at most 4 per sample"
+  - "Action names are mechanism-level phrases"
+  - "Situational cues must include clue_subtype"
+  - "At most 10 entities"

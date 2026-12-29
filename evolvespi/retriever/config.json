@@ -1,0 +1,11 @@
+{
+  "pip_install": [
+    "openai"
+  ],
+  "max_rounds": 3,
+  "patience": 2,
+  "n_grid": 20,
+  "n_gate": 40,
+  "n_val": 0,
+  "tracks": "gate"
+}
